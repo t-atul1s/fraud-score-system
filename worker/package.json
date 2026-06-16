@@ -1,0 +1,13 @@
+{
+  "name": "fraud-score-worker",
+  "version": "1.0.0",
+  "description": "Background worker that polls pending transactions and scores them via Rust CLI",
+  "main": "worker.js",
+  "scripts": {
+    "start": "node worker.js",
+    "once": "node worker.js --once"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
